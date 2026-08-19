@@ -1,0 +1,14 @@
+#area = input("Choose an area: (Gaza), (Rafah) or (Deir) \n")
+#if area.lower()=="gaza":
+#    print("Gaza is beautiful!")
+#elif area.upper()=="RAFAH":
+#    print("Rafah is hot.")
+#elif area.lower()=="deir":
+#    print("You choose Deir.")
+#else:
+#    print(f"Sorry, {area} is not on our list.")
+area = input("Choose an area: (Gaza), (Rafah) or (Deir) \n")
+if area.lower()=="gaza" or area.lower()=="rafah" or area.lower()=="deir":
+    print(f"{area} is on our list!")
+else:
+    print(f"Sorry, {area} is not on our list!")

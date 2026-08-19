@@ -1,0 +1,29 @@
+print("""
+──▄────▄▄▄▄▄▄▄────▄───
+─▀▀▄─▄█████████▄─▄▀▀──
+─────██─▀███▀─██──────
+───▄─▀████▀████▀─▄────
+─▀█────██▀█▀██────█▀──
+
+""")
+print("Welcome to my island!")
+print("There are two doors in front of you. 🚪 a red door and 🚪 a blue door") 
+door =input("Which door do you want to open? ").lower()
+if door=="red":
+    print("Great! now you entered a room.\nyou found three boxes:🎁white,🎁black,🎁green")
+    box =input("Which box do you open? ").lower()
+    if box=="green":
+        print("Congratulations! You found the treasure!💰💰💰")
+    elif box=="white":
+        print("Oops! You opened abox filled with snakes🐍🐍🐍")
+    elif box=="black":
+        print("Oops! You opened abox filled with spiders🕸️🕸️🕸️")
+    else:
+        print("Invalid choice!🤷‍♂️🤷‍♂️🤷‍♂️")
+elif door=="blue":
+    print("Oops! You chose the crocodile door.\nGame over!🦈🦈🦈")
+else:
+    print("Invalid choice!🤷‍♂️🤷‍♂️🤷‍♂️")
+
+
+#print("🚪🤷‍♂️🕳️🕸️🐍💰")🦈

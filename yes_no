@@ -1,0 +1,9 @@
+X= input("Choose between YES,NO,MAYBE: \n")
+if X=="YES":
+    print("You choose YES!")
+elif X=="NO":
+    print("You choose NO!")
+elif X=="MAYBE":
+    print("You choose MAYBE!")
+else:
+    print("Sorry, You should be carefull.")

@@ -1,0 +1,6 @@
+name = input("Please enter your name \n")
+password = input("Please enter your password \n")
+if name.lower()=="soad" and password.lower()=="hithere":
+   print("Welcome back!")
+else:
+   print("Sorry, wrong name or password!")

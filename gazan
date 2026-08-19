@@ -1,0 +1,10 @@
+is_gazan = input("Are you Gazan? (YES) or (NO)\n").lower()
+if is_gazan=="yes":
+    print("Good, that is the first step")
+    is_18 = input("Are you above 18? (YES) or (NO)\n").lower()
+    if is_18=="yes":
+        print("You can have an ID.")
+    else:
+        print("Sorry, you have to be 18 or older\nPlease try again when you are 18")
+else:
+    print("Sorry,a Gazan ID is give only to Gazan")
